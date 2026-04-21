@@ -1,0 +1,16 @@
+/* styles.css */
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background: linear-gradient(to bottom, blue, black);
+}
+
+canvas {
+    display: block;
+}
